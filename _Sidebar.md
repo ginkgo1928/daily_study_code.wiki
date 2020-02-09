@@ -1,1 +1,1 @@
-# ECMAScript
+# ES6+
